@@ -63,7 +63,27 @@ body {
   display: flex;
   flex-direction: column;
   box-sizing: border-box;
+  background-image: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url("public/images/DOJQ1737.PNG");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  cursor: pointer;
+  object-fit: cover;
+  
+
+  
 }
+
+.card{
+width: 100%;
+ align-self: center;
+ 
+ 
+}
+.card.wrong{
+  align-self: start;
+}
+
 
 h1,
 h2 {
@@ -137,8 +157,20 @@ button {
   color: white;
 }
 
+button:hover{
+  opacity:0.6;
+}
+
+button.bg-danger:active{
+  background-color: rgb(241, 167, 167);
+}
+
 button.prev {
   background-color: rgb(100, 2, 2);
 }
-@media (max-width: 76px) {
+@media (max-width: 760px) {
+  .timer{
+    font-size: 12px;
+  }
+
 }

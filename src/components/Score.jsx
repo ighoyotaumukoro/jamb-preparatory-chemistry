@@ -1,4 +1,10 @@
-function Score({ questionBank, userAnswers, restartQuiz }) {
+import { useNavigate } from "react-router-dom";
+import WrongAnswers from "./Review";
+const Score = ({ questionBank, userAnswers, restartQuiz }) => {
+  const navigate = useNavigate();
+  const handleRedirect = () => {
+    navigate("/wronganswers",{ state: {userAnswers, questionBank}})}
+  ;
   function getScore() {
     let finalScore = 0;
 
@@ -20,14 +26,19 @@ function Score({ questionBank, userAnswers, restartQuiz }) {
             <p>
               Your Score: {score}/{questionBank.length}
             </p>
-            <button onClick={restartQuiz} className="rounded-3">
-              Retake Quiz
-            </button>
+            <div className="d-flex justify-content-between">
+              <button onClick={handleRedirect} className="bg-danger rounded-3">
+              See Review
+              </button>
+              <button onClick={restartQuiz} className="rounded-3">
+                Retake Quiz
+              </button>
+            </div>
           </div>
         </div>
       </div>
     </>
   );
-}
+};
 
 export default Score;
