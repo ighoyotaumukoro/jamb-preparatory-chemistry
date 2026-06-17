@@ -27,10 +27,10 @@ const Score = ({ questionBank, userAnswers, restartQuiz }) => {
               Your Score: {score}/{questionBank.length}
             </p>
             <div className="d-flex justify-content-between">
-              <button onClick={handleRedirect} className="bg-danger rounded-3">
+              <button onClick={handleRedirect} className="border-0 bg-danger rounded-3">
               See Review
               </button>
-              <button onClick={restartQuiz} className="rounded-3">
+              <button onClick={restartQuiz} className="border-0 rounded-3">
                 Retake Quiz
               </button>
             </div>

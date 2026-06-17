@@ -21,8 +21,8 @@ const Reviews = () => {
             className="mb-4 p-3 rounded"
             style={{
               background: isCorrect
-                ? "rgba(3, 248, 134, 0.8)"
-                : "rgba(252, 15, 39, 0.8)",
+                ? "rgba(1, 109, 59, 0.8)"
+                : "rgba(250, 46, 46, 0.8)",
             }}
           >
             <h5>
@@ -46,7 +46,7 @@ const Reviews = () => {
           </div>
         );
       })}
-      <button onClick={() => navigate(-1)} className="rounded-3 mb-4">
+      <button onClick={() => navigate(-1)} className="border-0 rounded-3 mb-4">
         Restart Quiz
       </button>
     </div>

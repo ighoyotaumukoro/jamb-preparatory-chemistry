@@ -53,8 +53,8 @@ const QuestionandAnswer = () =>[
       question:
         "25cm3 of a solution of KOH containing 0.015mole of the base in 250cm3 of solution were neutralized by 24.5cm3 of a dibasic acid H2X solution which contains 5.2g of acid per dm3 using methyl orange as indicator. Calculate respectively, the molarity of the acidic solution,the molar mass of the acid and the percentage by mass of X in H2X",
 
-      options: ["0.006mol/dm3,167g/mole,98.8% respectively", "0.03mol/dm3,167g/mole,98.8% respectively", "0.003mol/dm3,168g/mole,99.8% respectively", "0.03mol/dm3,166g/mole,100%% respectively"],
-      answer: "0.03mol/dm3,167g/mole,98.8% respectively",
+      options: ["0.006mol/dm3, 167g/mole, 98.8% respectively", "0.03mol/dm3, 167g/mole, 98.8% respectively", "0.003mol/dm3, 168g/mole, 99.8% respectively", "0.03mol/dm3,166g/mole,100%% respectively"],
+      answer: "0.03mol/dm3, 167g/mole, 98.8% respectively",
     },
 
     {

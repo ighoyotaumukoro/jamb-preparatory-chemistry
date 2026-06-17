@@ -79,16 +79,16 @@ function Chemquiz() {
   if (!quizStarted) {
     return (
       <div className="d-flex justify-content-center align-items-center vh-100" >
-      <div className="container-fluid w-75 w-md-50 card shadow border-0">
-        <div className="card-body bg-white text-center" style={{ fontFamily: "Georgia" }}>
-          <h1 className="mb-4 fw-bold">Instruction</h1>
+      <div className="container-fluid  card start shadow border-0">
+        <div className="card-body bg-white text-start " style={{ fontFamily: "intel" }}>
+          <h1 className="mb-4 fw-bold text-center">Instruction</h1>
           <h5>
             There are total of 50 JAMB past questions in this quiz. It is a
             timed quiz and you are expected to finish the quiz within 30 minutes. Failure
             to do that, will lead to automatic submit.
           </h5>
           <h5 className="my-5 text-start">Click the button below to start the quiz.</h5>
-          <button onClick={startQuiz} className="rounded-3">
+          <button onClick={startQuiz} className=" border-0 rounded-3">
             Start Quiz
           </button>
         </div>
@@ -102,17 +102,17 @@ function Chemquiz() {
   const formattedTime = `${minutes}:${seconds.toString().padStart(2, "0")}`;
 
   return (
-    <div className="app-container mt-5 card shadow border-0">
-      <div className="card-body" style={{ fontFamily: "Georgia" }}>
+    <div className="app-container mt-5 card shadow border-0  w-100">
+      <div className="card-body"style={{fontFamily:"Inter"}}>
         <div className="align-items-center mb-4">
           <h1 className="fw-bold">CHEMISTRY QUIZ</h1>
           <div className="timer fw-bold position-absolute end-0 ">Time left: {formattedTime}</div>
         </div>
-        <h2 className="fw-bold mb-5">
+        <h2 className="fw-bold mb-5" >
           Question {questionBank[currentQuestion].number}
         </h2>
         <div className="text-start">
-          <p className="question mb-4">
+          <p className="question mb-4 h4" style={{color:"rgb(7, 72, 211)"}}>
             {questionBank[currentQuestion].question}
           </p>
           {questionBank[currentQuestion].options.map((option) => (
@@ -131,14 +131,14 @@ function Chemquiz() {
             <button
               onClick={goToPrev}
               disabled={currentQuestion === 0}
-              className="prev rounded-3"
+              className="prev rounded-3 border-0"
             >
               Previous
             </button>
             <button
               onClick={goToNext}
               disabled={!selectedAnswer}
-              className="rounded-3"
+              className="rounded-3 border-0"
             >
               {currentQuestion === questionBank.length - 1
                 ? "Submit Quiz"

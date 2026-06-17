@@ -52,6 +52,9 @@
 
 body {
   margin: 0;
+  font-family: "Inter", sans-serif !important;
+  font-optical-sizing: auto
+
 }
 
 #root {
@@ -63,27 +66,23 @@ body {
   display: flex;
   flex-direction: column;
   box-sizing: border-box;
-  background-image: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url("public/images/DOJQ1737.PNG");
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+    url("public/images/DOJQ1737.PNG");
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
   cursor: pointer;
   object-fit: cover;
-  
-
-  
 }
 
-.card{
-width: 100%;
- align-self: center;
- 
- 
+.card {
+  width: 100%;
+  align-self: center;
 }
-.card.wrong{
+.card.wrong {
   align-self: start;
 }
-
 
 h1,
 h2 {
@@ -155,22 +154,35 @@ button {
   padding: 10px;
   background-color: rgb(13, 110, 46);
   color: white;
+  
 }
 
-button:hover{
-  opacity:0.6;
+button:hover {
+  opacity: 0.6;
 }
 
-button.bg-danger:active{
+button.bg-danger:active {
   background-color: rgb(241, 167, 167);
 }
 
 button.prev {
   background-color: rgb(100, 2, 2);
 }
+
+@media(min-width:760px){
+ .card.start {
+    max-width: 50% !important; 
+  } 
+}
 @media (max-width: 760px) {
-  .timer{
+  .timer {
     font-size: 12px;
   }
 
+  .card.start {
+    max-width: 100% !important; 
+  }
 }
+
+
+  
